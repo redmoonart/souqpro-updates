@@ -1,8 +1,8 @@
 {
-  "version": "1.1.0",
-  "url": "https://raw.githubusercontent.com/redmoonart/souqpro-updates/main/releases/SouqPro-Setup-1.1.0.exe",
-  "sha256": "e1c8e15bc33461a5d7a4bff96a8f742b25136231babdf5ac38c0ca1275597f29",
-  "notes": "فواتير رسمية، أسعار الجملة، العروض، الاستبدال، العمال، التوصيل، الشبكة، التحديث التلقائي",
-  "date": "2026-11-28T15:19:44.258Z",
-  "sig": "ZEohkrn1HlqXnpHjloGhFhuTe5YZEHfTRG9y8m+MbaSBYARr9rbzv9JoGFqLSzDzK/XlYswaeCMoK2QORV7+BA=="
+  "version": "1.2.0",
+  "url": "https://raw.githubusercontent.com/redmoonart/souqpro-updates/main/releases/SouqPro-Setup-1.2.0.exe",
+  "sha256": "5512aa0efae56a9aa3e66b8716714ba827d93f0121b9d5d332cb4315ac2e5c10",
+  "notes": "ربط المتجر الإلكتروني: WooCommerce و Shopify و YouCan وأي موقع — مزامنة المنتجات والأسعار والمخزون والطلبيات والزبائن",
+  "date": "2026-12-01T11:26:58.225Z",
+  "sig": "D/W2Pj6bb7z1qeaIRiAVh3YocXXVDkXKgvv/n+ttKq/F77VQjXoB98lWJFw39R598ThfyfV3kz3/eOrA5drnCg=="
 }
